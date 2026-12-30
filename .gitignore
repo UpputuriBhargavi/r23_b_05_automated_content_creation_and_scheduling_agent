@@ -8,5 +8,6 @@ data/
 generated_media/*
 !generated_media/.gitkeep
 project_backup.zip
+voice_test.mp3
 modules.zip
 .venv/
