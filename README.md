@@ -1,48 +1,47 @@
-
 # Automated Content Creation and Scheduling Agent
 
-## Project Overview
+## 1. Project Overview
 
-The Automated Content Creation and Scheduling Agent is an AI-powered application designed to automate the process of creating, managing and scheduling digital content.
+The Automated Content Creation and Scheduling Agent is an AI-powered application designed to automate digital content creation, management and scheduling.
 
-The application uses Artificial Intelligence, Python and Streamlit to generate topic-based content, relevant media, voice narration and videos. It also provides scheduling and content management features through an interactive dashboard.
 
-## Objectives
 
-- Automate digital content creation.
-- Generate content based on user-provided topics.
-- Support multiple languages.
-- Generate relevant images and voice narration.
-- Create narrated explainer videos.
-- Schedule social media posts.
-- Provide an interactive dashboard for content management.
+Using Artificial Intelligence, Python and Streamlit, the application generates topic-based content, relevant images, captions, hashtags, voice narration and explainer videos. It also provides an interactive dashboard for managing and scheduling content.
 
-## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Backend development |
-| Streamlit | Web application interface |
-| Google Gemini | AI content generation |
-| SQLite | Database management |
-| gTTS | Voice narration |
-| MoviePy | Video processing |
-| APScheduler | Post scheduling |
-| GitHub | Version control |
 
-## Project Structure
+**PACE Institute of Technology and Sciences**\
+Department of Artificial Intelligence and Machine Learning (AIML)\
+Batch 5, Section B | Academic Year: 2026–2027
 
-- `app.py` - Main Streamlit application
-- `modules/` - Application modules
-- `check_modules/` - Supporting module files
-- `generated_media/` - Generated media storage
-- `literature_review/` - Research papers and literature survey
-- `report/` - Final project report
-- `ppt/` - Final review presentation
-- `dataset_links/` - Dataset and resource links
-- `requirements.txt` - Python dependencies
 
-## Installation and Setup
+
+**Project Guide:** Dr. Raghunathreddy, M.Tech, PhD.
+
+## 2. Team Details and Contributions
+
+| Name                 | Roll Number | Contribution                                                         |
+| -------------------- | ----------- | -------------------------------------------------------------------- |
+| Bhargavi Upputuri    | 23KQ1A6190  | AI Content Generation, Dashboard Development and Project Integration |
+| Durga Prasad Rayalla | 23KQ1A61D1  | Backend Development, Database Management and Scheduling              |
+| Kiran Kumar Borra    | 24KQ5A6110  | Media Generation, Image Processing and Voice Narration               |
+| Koteswara Rao Kasula | 23KQ1A61A8  | User Interface Development and Content Management                    |
+| Thahir Shaik         | 23KQ1A61C6  | API Integration, Testing and Debugging                               |
+
+## 3. Technologies Used
+
+| Technology    | Purpose                   |
+| ------------- | ------------------------- |
+| Python        | Backend development       |
+| Streamlit     | Web application interface |
+| Google Gemini | AI content generation     |
+| SQLite        | Database management       |
+| gTTS          | Voice narration           |
+| MoviePy       | Video processing          |
+| APScheduler   | Post scheduling           |
+| GitHub        | Version control           |
+
+## 4. Installation and Setup
 
 ### Requirements
 
@@ -53,84 +52,64 @@ The application uses Artificial Intelligence, Python and Streamlit to generate t
 
 ### Installation
 
-Clone the repository:
-
-```bash
+**Step 1: Clone the repository**
+```
 git clone https://github.com/UpputuriBhargavi/r23_b_05_automated_content_creation_and_scheduling_agent.git
 ```
 
-Move into the project directory:
-
-```bash
+**Step 2: Navigate to the project directory**
+```
 cd r23_b_05_automated_content_creation_and_scheduling_agent
 ```
 
-Create a virtual environment:
-
-```bash
+**Step 3: Create a virtual environment**
+```
 python -m venv .venv
 ```
 
-Activate it on Windows:
-
-```powershell
+**Step 4: Activate the environment on Windows**
+```
 .venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
-
-```bash
+**Step 5: Install the required dependencies**
+```
 pip install -r requirements.txt
 ```
 
-Configure your API key in a private `.env` file.
+**Step 6: Configure API keys**
 
-Run the application:
 
-```bash
-streamlit run app.py
+
+Configure the required API keys in a private `.env` file. Do not upload your actual API keys to GitHub.
+
+
+
+**Step 7: Run the application**
+
+
+
+Run the following command from the repository root:
+```
+streamlit run code/app.py
 ```
 
-## Main Features
+## 5. Sample Output
 
-1. AI-Based Content Generation
-2. Multilingual Content Support
-3. Relevant Media Management
-4. AI Voice Narration
-5. Explainer Video Creation
-6. Social Media Scheduling
-7. Interactive Dashboard
-8. Content Analytics
 
-## Sample Output
+## 6. Repository Layout
 
-Screenshots of the application will be added here.
+code/ source and tests, literature_review/ , report/ , ppt/ , dataset_links/
 
-## Team Details
+## 7. Future Enhancements
 
-| Name | Roll Number | Contribution |
-|---|---|---|
-| [Team Member 1] | [Roll Number] | [Contribution] |
-| [Team Member 2] | [Roll Number] | [Contribution] |
-| [Team Member 3] | [Roll Number] | [Contribution] |
-| [Team Member 4] | [Roll Number] | [Contribution] |
-
-## Institution Details
-
-PACE Institute of Technology and Sciences
-
-Department of Artificial Intelligence and Machine Learning
-
-Academic Year: 2026–2027
-
-## Future Enhancements
-
-- Direct social media API integration.
-- Advanced AI-generated video support.
+- Integration with additional social media platforms.
+- Improved AI-generated video capabilities.
 - YouTube publishing integration.
-- Improved content analytics.
+- Advanced content engagement analytics.
 - Automated multi-platform publishing.
 
-## License
+## 8. **Limitations**
 
-This project is developed for academic purposes.
+- AI-generated content may sometimes contain incorrect information, so users should review the content before publishing.
+- Automatic social media publishing requires valid API credentials and appropriate platform permissions.
