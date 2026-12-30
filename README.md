@@ -1,79 +1,136 @@
-<<<<<<< HEAD
-# r23_b_05_automated_content_creation_and_scheduling_agent
-Automated Content Creation and Scheduling Agent using AI , Python and Streamlit
-=======
+
 # Automated Content Creation and Scheduling Agent
 
-A Streamlit project that accepts **any topic** and creates:
-- AI-written topic-specific introduction, materials, steps, caption and hashtags.
-- Topic-relevant images (Gemini Imagen where available; Pexels API fallback).
-- Text-to-speech narration (MP3; English, Telugu, Hindi, Tamil and Kannada).
-- A narrated step-by-step explainer slideshow video (MP4).
-- SQLite content calendar and background scheduler.
-- Meta Graph API publishing integration for Instagram image posts and Facebook Page photo posts.
+## Project Overview
 
-## Important limitations (read before demo)
-- You must provide your own API keys. The ZIP cannot contain private API keys.
-- Gemini image generation depends on model availability/permissions for your API key. Pexels fallback requires a Pexels API key. If neither returns images, the app creates a clean step-card video and tells you no relevant images were found; it does not pretend those cards are real photos.
-- The generated MP4 is a narrated explainer slideshow assembled from relevant images and step cards. It is not a fully animated AI-generated motion video.
-- Instagram/Facebook publishing requires approved Meta setup, eligible accounts, correct permissions/tokens, and a publicly accessible HTTPS URL for the media. A local file path is not enough.
-- The scheduler runs only while the app process is alive. For reliable 24/7 publishing, deploy on an always-on host with persistent media storage and a public HTTPS media URL.
-- This version schedules Instagram single-image posts and Facebook Page photo posts. It does not claim to support every social platform or native Reels/YouTube publishing.
+The Automated Content Creation and Scheduling Agent is an AI-powered application designed to automate the process of creating, managing and scheduling digital content.
 
-## Windows setup (PowerShell)
-1. Extract this ZIP.
-2. Open the extracted `Automated_Content_Creation_and_Scheduling_Agent` folder in VS Code.
-3. Open Terminal and run:
+The application uses Artificial Intelligence, Python and Streamlit to generate topic-based content, relevant media, voice narration and videos. It also provides scheduling and content management features through an interactive dashboard.
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-Copy-Item .env.example .env
+## Objectives
+
+- Automate digital content creation.
+- Generate content based on user-provided topics.
+- Support multiple languages.
+- Generate relevant images and voice narration.
+- Create narrated explainer videos.
+- Schedule social media posts.
+- Provide an interactive dashboard for content management.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend development |
+| Streamlit | Web application interface |
+| Google Gemini | AI content generation |
+| SQLite | Database management |
+| gTTS | Voice narration |
+| MoviePy | Video processing |
+| APScheduler | Post scheduling |
+| GitHub | Version control |
+
+## Project Structure
+
+- `app.py` - Main Streamlit application
+- `modules/` - Application modules
+- `check_modules/` - Supporting module files
+- `generated_media/` - Generated media storage
+- `literature_review/` - Research papers and literature survey
+- `report/` - Final project report
+- `ppt/` - Final review presentation
+- `dataset_links/` - Dataset and resource links
+- `requirements.txt` - Python dependencies
+
+## Installation and Setup
+
+### Requirements
+
+- Python 3.10 or later
+- Visual Studio Code
+- Git
+- Gemini API key
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/UpputuriBhargavi/r23_b_05_automated_content_creation_and_scheduling_agent.git
 ```
 
-4. Open `.env` and add your `GEMINI_API_KEY`. Optional integrations:
-   - `PEXELS_API_KEY`
-   - `META_ACCESS_TOKEN`
-   - `META_INSTAGRAM_ACCOUNT_ID`
-   - `META_PAGE_ID`
-   - `PUBLIC_MEDIA_BASE_URL`
-5. Run:
+Move into the project directory:
+
+```bash
+cd r23_b_05_automated_content_creation_and_scheduling_agent
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
 
 ```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure your API key in a private `.env` file.
+
+Run the application:
+
+```bash
 streamlit run app.py
 ```
 
-## API keys
-- Gemini: https://aistudio.google.com/app/apikey
-- Meta developer portal: https://developers.facebook.com/
-- Pexels API: https://www.pexels.com/api/ (availability of new API keys may vary)
+## Main Features
 
-## How to test
-Enter `How to cook chicken biryani`, choose English, Instagram, and Generate.
-Then try unrelated topics such as `How solar panels work`, `How to prepare for a job interview`, or `How to grow tomatoes`. The prompts are topic-agnostic and the image queries are generated from each topic.
+1. AI-Based Content Generation
+2. Multilingual Content Support
+3. Relevant Media Management
+4. AI Voice Narration
+5. Explainer Video Creation
+6. Social Media Scheduling
+7. Interactive Dashboard
+8. Content Analytics
 
-## Project structure
-```text
-Automated_Content_Creation_and_Scheduling_Agent/
-├── app.py
-├── requirements.txt
-├── .env.example
-├── README.md
-├── modules/
-│   ├── content_engine.py
-│   ├── media_engine.py
-│   ├── publisher.py
-│   ├── scheduler.py
-│   └── database.py
-└── generated_media/
-```
+## Sample Output
 
-## Security
-Never upload `.env` or API keys to GitHub. Keep `.env` private. Do not commit access tokens.
+Screenshots of the application will be added here.
 
+## Team Details
 
-## Advanced dashboard theme
-The Streamlit interface now uses a dark navy background, purple/blue neon gradients, sidebar navigation, metric cards, a recent-activity panel, and feature tiles. Existing content generation, media, scheduling, and setup workflows are preserved.
->>>>>>> 7fe0a0c (Initial submission of Automated Content Creation and Scheduling Agent)
+| Name | Roll Number | Contribution |
+|---|---|---|
+| [Team Member 1] | [Roll Number] | [Contribution] |
+| [Team Member 2] | [Roll Number] | [Contribution] |
+| [Team Member 3] | [Roll Number] | [Contribution] |
+| [Team Member 4] | [Roll Number] | [Contribution] |
+
+## Institution Details
+
+PACE Institute of Technology and Sciences
+
+Department of Artificial Intelligence and Machine Learning
+
+Academic Year: 2026–2027
+
+## Future Enhancements
+
+- Direct social media API integration.
+- Advanced AI-generated video support.
+- YouTube publishing integration.
+- Improved content analytics.
+- Automated multi-platform publishing.
+
+## License
+
+This project is developed for academic purposes.

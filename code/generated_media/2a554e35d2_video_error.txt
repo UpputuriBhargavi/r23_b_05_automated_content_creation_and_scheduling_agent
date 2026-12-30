@@ -1,0 +1,1 @@
+Magic Hour error (402): {'code': 'insufficient_credits', 'message': 'Rendering will cost 240 credits. You have 110 credits. Please adjust the settings to reduce credits needed, buy credits, or upgrade your plan. Manage billing and Auto Reload at https://magichour.ai/developer?tab=analytics-billing', 'credit_shortfall': 130, 'credits_available': 110, 'credits_required': 240}

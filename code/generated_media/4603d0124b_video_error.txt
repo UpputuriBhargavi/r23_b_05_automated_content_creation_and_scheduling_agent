@@ -1,0 +1,1 @@
+Magic Hour request failed (402): {"code":"plan_upgrade_required","message":"Free plans can generate up to 10s. Upgrade to create longer videos."}
