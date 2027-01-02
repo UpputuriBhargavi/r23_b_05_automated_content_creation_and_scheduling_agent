@@ -109,7 +109,7 @@ code/ source and tests, literature_review/ , report/ , ppt/ , dataset_links/
 - Advanced content engagement analytics.
 - Automated multi-platform publishing.
 
-## 8. **Limitations**
+## 7. **Limitations**
 
 - AI-generated content may sometimes contain incorrect information, so users should review the content before publishing.
 - Automatic social media publishing requires valid API credentials and appropriate platform permissions.
