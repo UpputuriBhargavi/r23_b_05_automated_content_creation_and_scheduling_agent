@@ -97,11 +97,11 @@ streamlit run code/app.py
 
 
 
-## 6. Repository Layout
+## 5. Repository Layout
 
 code/ source and tests, literature_review/ , report/ , ppt/ , dataset_links/
 
-## 7. Future Enhancements
+## 6. Future Enhancements
 
 - Integration with additional social media platforms.
 - Improved AI-generated video capabilities.
