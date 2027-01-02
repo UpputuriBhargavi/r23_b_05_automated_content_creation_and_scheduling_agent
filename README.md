@@ -94,7 +94,7 @@ Run the following command from the repository root:
 streamlit run code/app.py
 ```
 
-## 5. Sample Output
+
 
 
 ## 6. Repository Layout
